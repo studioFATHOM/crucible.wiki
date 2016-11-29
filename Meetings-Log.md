@@ -1,0 +1,1 @@
+This log will be used for recording meeting notes during the gathering of Crucible resources.
