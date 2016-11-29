@@ -9,6 +9,10 @@ This Wiki will be used for to direct interested parties to information on the Cr
 5. [Electronic Design Specifications, Fabrication, Assembly](https://github.com/luzlab/crucible/wiki/Electronic-Design,-Fabrication,-and-Assembly)
 6. [BOM](https://github.com/luzlab/crucible/wiki/BOM-Mark-1) and Full Assembly
 
+# ZenHub
+
+I use ZenHub to create the Boards and project management-y related stuff. I like that ZenHub sits quietly on Github and is fairly lightweight. Some useful ZenHub information is on their [blog](https://www.zenhub.com/blog/). You can download the chrome extension from there. There appears to be more integration features that I haven't really started using yet, so feel free to recommend. Just create an issue!
+
 # Guidelines for Documentation (in progress)
 
 Obviously it is important for everyone to document their work on this project. The nature of this endeavor, such as having streams of work in hardware, software, electronics, and biological design and experimentation, means we all need to document our work such that another team member can understand and pick-up from a specific point. In order to help accomplish this, I lay out some guidelines for documentation
