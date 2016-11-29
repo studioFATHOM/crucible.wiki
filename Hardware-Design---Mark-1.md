@@ -1,1 +1,0 @@
-This Wiki is to be used to detail the Design Specification of Crucible Mark 1 Hardware specifications and links to Autodesk Fusion 360 repository. 
