@@ -1,1 +1,0 @@
-This Wiki is to be used to detail the Hardware assembly instructions of Crucible Mark 1 
